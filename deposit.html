@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Deposits</title>
+
+<!-- AdminLTE CSS -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/admin-lte/3.2.0/css/adminlte.min.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+<!-- JS -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/4.6.2/js/bootstrap.bundle.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/admin-lte/3.2.0/js/adminlte.min.js"></script>
+
+</head>
+
+<body class="hold-transition sidebar-mini layout-fixed">
+
+<div class="wrapper">
+
+<!-- Navbar -->
+<nav class="main-header navbar navbar-expand navbar-white navbar-light">
+<a class="nav-link" data-widget="pushmenu"><i class="fas fa-bars"></i></a>
+</nav>
+
+<!-- Sidebar -->
+<aside class="main-sidebar sidebar-dark-primary elevation-4">
+<a href="#" class="brand-link text-center">Internet Banking</a>
+
+<div class="sidebar">
+<ul class="nav nav-pills nav-sidebar flex-column">
+<li><a href="dashboard.html" class="nav-link">Dashboard</a></li>
+<li><a href="clients.html" class="nav-link">Clients</a></li>
+<li><a href="deposits.html" class="nav-link active">Deposits</a></li>
+</ul>
+</div>
+</aside>
+
+<!-- Content -->
+<div class="content-wrapper">
+
+<section class="content-header">
+<div class="container-fluid">
+<h3>Deposits</h3>
+<p>Select on any account to deposit money</p>
+</div>
+</section>
+
+<section class="content">
+<div class="container-fluid">
+
+<div class="card">
+
+<div class="card-header">
+<h3 class="card-title">Deposit Accounts</h3>
+</div>
+
+<div class="card-body">
+
+<!-- CONTROLS -->
+<div class="row mb-3">
+<div class="col-md-6">
+Show 
+<select class="form-control form-control-sm" style="width:80px; display:inline;">
+<option>10</option>
+<option>25</option>
+<option>50</option>
+</select> entries
+</div>
+
+<div class="col-md-6 text-right">
+Search:
+<input type="text" class="form-control form-control-sm" style="width:150px; display:inline;">
+</div>
+</div>
+
+<!-- TABLE -->
+<table class="table table-bordered table-striped">
+
+<thead>
+<tr>
+<th>#</th>
+<th>Name</th>
+<th>Account No.</th>
+<th>Rate</th>
+<th>Acc. Type</th>
+<th>Acc. Owner</th>
+<th>Action</th>
+</tr>
+</thead>
+
+<tbody>
+
+<tr>
+<td>1</td>
+<td>Christine Moore</td>
+<td>421873905</td>
+<td>20%</td>
+<td>Current Account</td>
+<td>Christine Moore</td>
+<td><button class="btn btn-success btn-sm">Deposit</button></td>
+</tr>
+
+<tr>
+<td>2</td>
+<td>Harry M Den</td>
+<td>357146928</td>
+<td>20%</td>
+<td>Savings</td>
+<td>Harry Den</td>
+<td><button class="btn btn-success btn-sm">Deposit</button></td>
+</tr>
+
+<tr>
+<td>3</td>
+<td>Amanda Stiefel</td>
+<td>287359614</td>
+<td>20%</td>
+<td>Savings</td>
+<td>Amanda Stiefel</td>
+<td><button class="btn btn-success btn-sm">Deposit</button></td>
+</tr>
+
+<tr>
+<td>4</td>
+<td>Johnnie Reyes</td>
+<td>705239816</td>
+<td>10%</td>
+<td>Retirement</td>
+<td>Johnnie J. Reyes</td>
+<td><button class="btn btn-success btn-sm">Deposit</button></td>
+</tr>
+
+<tr>
+<td>5</td>
+<td>Liam M. Moore</td>
+<td>719360482</td>
+<td>20%</td>
+<td>Savings</td>
+<td>Liam Moore</td>
+<td><button class="btn btn-success btn-sm">Deposit</button></td>
+</tr>
+
+<tr>
+<td>6</td>
+<td>Johnny M. Doen</td>
+<td>724310586</td>
+<td>40%</td>
+<td>Fixed Deposit Account</td>
+<td>John Doe</td>
+<td><button class="btn btn-success btn-sm">Deposit</button></td>
+</tr>
+
+</tbody>
+
+</table>
+
+</div>
+</div>
+
+</div>
+</section>
+
+</div>
+
+</div>
+
+</body>
+</html>
